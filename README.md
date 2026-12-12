@@ -1,6 +1,6 @@
 # Second-order Sallen–Key active low-pass filter
 
-Independent electrical engineering project exploring analog filter design, simulation, PCB layout, fabrication preparation and breadboard testing. The circuit targets a nominal 1 kHz low-pass response using a single 5 V supply and a buffered 2.5 V reference. I have finished everything besides soldering and assembling the PCB, will complete soon.
+Independent electrical engineering project exploring analog filter design, simulation, PCB layout, fabrication preparation and breadboard testing. The circuit targets a nominal 1 kHz low-pass response using a single 5 V supply and a buffered 2.5 V reference. I have finished circuit design, simulation, and PCB fabrication, and PCB assembly & experimental testing is in progress.
 
 ![KiCad 3D render of the proposed PCB](images/pcb_3d_render.webp)
 
