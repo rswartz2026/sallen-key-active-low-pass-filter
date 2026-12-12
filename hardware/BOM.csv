@@ -1,0 +1,18 @@
+reference,value,description
+R1,15k,Resistor
+R2,15k,Resistor
+R3,10k,Resistor
+R4,330,Resistor
+R5,10k,Resistor
+R6,10k,Resistor
+R7,1k,Resistor
+R8,1k,Resistor
+R9,5.6k,Resistor
+C1,10n,Capacitor
+C2,10n,Capacitor
+C3,100n,Capacitor
+C4,100n,Capacitor
+U1,MCP6002-xP,Dual operational amplifier
+J1,Conn_01x02,Two-pin connector
+J2,Conn_01x02,Two-pin connector
+J3,Conn_01x02,Two-pin connector

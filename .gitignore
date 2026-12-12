@@ -1,0 +1,10 @@
+# Local application files and simulation output
+*.kicad_prl
+*.lck
+~*.lck
+*-backups/
+*.raw
+*.log
+*.asv
+.DS_Store
+Thumbs.db
